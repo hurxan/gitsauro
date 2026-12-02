@@ -1,0 +1,13 @@
+<!doctype html>
+<!-- UI test page: the real frontend talking to the real Git layer through
+     `cargo run --example ui_bridge -- <repo>` instead of the Tauri window. Dev only. -->
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GitSauro (UI test)</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./bridge.ts"></script>
+  </body>
+</html>
